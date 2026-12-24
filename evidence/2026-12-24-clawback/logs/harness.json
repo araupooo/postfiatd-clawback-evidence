@@ -1,0 +1,234 @@
+{
+  "cases": [
+    {
+      "case": "flags_mask_universal_only",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "tx_format_feature_gate",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_issue_valid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_issue_holder_field_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_issue_self_bad_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_issue_xrp_rejected",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_issue_zero_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_issue_negative_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_issue_holder_check_before_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_mpt_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_mpt_missing_holder",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_mpt_self_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_mpt_over_max",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_mpt_zero_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_mpt_valid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_no_issuer_account",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_no_holder_account",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_pseudo_account_sav",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_amm_account",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_issue_no_allow_flag",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_issue_nofreeze_blocks",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_issue_no_line",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_issue_positive_balance_wrong_order",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_issue_negative_balance_wrong_order",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_issue_positive_balance_correct_order",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_issue_negative_balance_correct_order",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_issue_zero_balance_sign_skipped",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_issue_zero_holds_insufficient",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_issue_frozen_ignored",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_mpt_no_issuance",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_mpt_cannot_clawback",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_mpt_wrong_issuer",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_mpt_no_token",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_mpt_zero_holds",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_mpt_valid_auth_ignored",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_issue_partial_min_spendable",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_issue_full_when_spendable_exceeds",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_issue_self_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_mpt_partial_min_spendable",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_mpt_check_issuer_false",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "setaccount_set_clawback_nofreeze_rejected",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "setaccount_set_clawback_owners_rejected",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "setaccount_set_nofreeze_when_clawback_rejected",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "setaccount_apply_sets_lsf_no_clear_path",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "setaccount_feature_off_noop",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "d26d3f21b4b0242d715c8db6c0ffcd8a1fe2d934be7d71de3530fddce458d83d",
+  "overall_pass": true,
+  "passed": 45,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 45
+}
